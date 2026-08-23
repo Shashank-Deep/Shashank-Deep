@@ -36,8 +36,3 @@ Java 17 · Spring Boot · Angular 19 · MySQL. Live weather data via a third-par
 | **Databases** | PostgreSQL, MySQL |
 | **Cloud & DevOps** | Docker, Kubernetes, Jenkins (CI/CD), Helm Charts, GitHub, Grafana |
 | **Concepts** | Distributed Systems, OOP, SOLID Principles, System Design, Agile/Scrum |
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Shashank-Deep&show_icons=true&theme=default&hide_title=false" alt="Shashank's GitHub Stats" height="165">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Shashank-Deep&layout=compact" alt="Top Languages" height="165">
-</p>
