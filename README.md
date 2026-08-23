@@ -27,9 +27,6 @@ Outside of work, I build full-stack projects end-to-end — API design, auditing
 **[AeroWeather](https://github.com/Shashank-Deep/AeroWeather-WebApp)** — Real-time weather dashboard & auditing system
 Java 17 · Spring Boot · Angular 19 · MySQL. Live weather data via a third-party API, Hibernate Envers auditing, custom exception handling, IP-based rate limiting, and a runtime-controllable background scheduler.
 
-**Smart Expense Tracker** — Personal finance management system
-Spring Boot · Angular · MySQL. Full CRUD expense tracking with unlimited categories, validated REST APIs, and real-time analytics on a responsive Angular dashboard.
-
 ### Skills
 
 | | |
