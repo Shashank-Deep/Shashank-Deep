@@ -12,7 +12,7 @@
   <img alt="Jenkins" src="https://img.shields.io/badge/Jenkins-D24939?logo=jenkins&logoColor=white">
 </p>
 
-I'm a results-oriented Java developer with 2+ years of experience building RESTful APIs and microservices with **Spring Boot**, **PostgreSQL**, and **Angular** in high-throughput banking environments. At Intellect Design Arena, I work on HDFC Bank's enterprise lending platform, collaborating with 50+ engineers to support 10,000+ Relationship Managers across India — building backend logic for agri-lending applications, bank-statement processing, and end-to-end system integrations.
+I'm a results-oriented Java developer with 2+ years of experience building RESTful APIs and microservices with **Java**, **Spring Boot**, **PostgreSQL**, and **Angular** in high-throughput banking environments. At Intellect Design Arena, I work on HDFC Bank's enterprise lending platform, collaborating with 50+ engineers to support 10,000+ Relationship Managers across India — building backend logic for agri-lending applications, bank-statement processing, and end-to-end system integrations.
 
 Outside of work, I build full-stack projects end-to-end — API design, auditing, containerization, and CI/CD — and I like getting the "boring but important" parts right: rate limiting, error handling, and observability.
 
