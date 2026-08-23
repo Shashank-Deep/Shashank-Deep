@@ -22,11 +22,6 @@ Outside of work, I build full-stack projects end-to-end — API design, auditing
 - 💬 Ask me about Spring Boot, microservices, or system design
 - 📫 Reach me at **shashankdeep.647@gmail.com**
 
-### Featured Projects
-
-**[AeroWeather](https://github.com/Shashank-Deep/AeroWeather-WebApp)** — Real-time weather dashboard & auditing system
-Java 17 · Spring Boot · Angular 19 · MySQL. Live weather data via a third-party API, Hibernate Envers auditing, custom exception handling, IP-based rate limiting, and a runtime-controllable background scheduler.
-
 ### Skills
 
 | | |
